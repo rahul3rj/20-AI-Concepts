@@ -8,12 +8,12 @@ const CONFIG = {
   handle: "@rahul_3rj",
   profileUrl: "https://x.com/rahul_3rj",
   avatarPath: "./assets/avatar.jpg",
-  expectedPostUrl: "", // Optional: paste your live X post URL here once deployed
+  expectedPostUrl: "https://x.com/rahul_3rj/status/2138223316607635961?P7=4v66mhZnxG7O-zQkmhs&s=20",
   pdfPath: "./assets/20-AI-Concepts-Field-Guide.pdf",
   pdfFilename: "20-AI-Concepts-Field-Guide.pdf",
   followWaitSeconds: 3,
   challengeHours: 24,
-  strictHandleMatch: false,
+  strictHandleMatch: true,
 };
 
 const STORAGE_KEY = "ai20_download_gate_v1";
@@ -83,6 +83,9 @@ function hydrateConfig() {
   });
   document.querySelectorAll("[data-profile-link]").forEach((link) => {
     link.href = CONFIG.profileUrl;
+  });
+  document.querySelectorAll("[data-post-link]").forEach((link) => {
+    link.href = CONFIG.expectedPostUrl || CONFIG.profileUrl;
   });
   el.postUrlInput.placeholder = `https://x.com/${cleanHandle}/status/...`;
   el.downloadBtn.href = CONFIG.pdfPath;
