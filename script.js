@@ -37,9 +37,6 @@ const el = {
   pasteBtn: document.getElementById("pasteBtn"),
   step1Feedback: document.getElementById("step1Feedback"),
   followBtn: document.getElementById("followBtn"),
-  waitStatus: document.getElementById("waitStatus"),
-  waitText: document.getElementById("waitText"),
-  waitBarFill: document.getElementById("waitBarFill"),
   followedBtn: document.getElementById("followedBtn"),
   followedLabel: document.getElementById("followedLabel"),
   followedIcon: document.getElementById("followedIcon"),
@@ -200,20 +197,8 @@ function loadOrInitVisitorAccess() {
   return record;
 }
 
-function formatLocalStart(timestampMs) {
-  try {
-    return new Date(timestampMs).toLocaleTimeString([], {
-      hour: "numeric",
-      minute: "2-digit",
-    });
-  } catch {
-    return "";
-  }
-}
-
 function startAccessCountdown() {
   const access = loadOrInitVisitorAccess();
-  const startedLabel = formatLocalStart(access.firstOpenedAt);
 
   const renderTick = () => {
     const remainingMs = Math.max(0, access.expiresAt - Date.now());
@@ -229,12 +214,10 @@ function startAccessCountdown() {
     if (el.cdStartedNote) {
       if (remainingMs === 0) {
         el.cdStartedNote.textContent =
-          "Your 24-hour window ended — access still stays free.";
-      } else if (startedLabel) {
-        el.cdStartedNote.textContent = `Started on this device at ${startedLabel} · Access stays free.`;
+          "Access window ended · Download still stays free.";
       } else {
         el.cdStartedNote.textContent =
-          "Started on this device · Access stays free.";
+          "Limited-time free access · No sign-up required.";
       }
     }
   };
@@ -319,9 +302,6 @@ function resetFollowCheckUi() {
   el.followedBtn.setAttribute("aria-disabled", "true");
   el.followedLabel.textContent = "I followed";
   el.followedIcon.textContent = "→";
-  el.waitStatus.classList.remove("is-counting", "is-ready");
-  el.waitText.textContent = `Click Follow above to start the ${CONFIG.followWaitSeconds}-second check.`;
-  el.waitBarFill.style.width = "0%";
   el.step2Feedback.textContent = "";
 }
 
@@ -392,8 +372,6 @@ function startFollowTimer() {
 
   el.followedBtn.classList.add("is-locked");
   el.followedBtn.setAttribute("aria-disabled", "true");
-  el.waitStatus.classList.remove("is-ready");
-  el.waitStatus.classList.add("is-counting");
 
   if (followTimerId) clearInterval(followTimerId);
 
@@ -402,22 +380,14 @@ function startFollowTimer() {
   const tick = () => {
     const elapsedMs = Date.now() - state.followStartedAt;
     const remainingMs = Math.max(0, totalMs - elapsedMs);
-    const pct = Math.min(100, (elapsedMs / totalMs) * 100);
-    el.waitBarFill.style.width = `${pct.toFixed(1)}%`;
 
     if (remainingMs > 0) {
-      const secsLeft = Math.ceil(remainingMs / 1000);
-      el.waitText.textContent = `Checking your follow… ${secsLeft}s remaining.`;
-      el.followedLabel.textContent = `I followed (${secsLeft}s)`;
       return;
     }
 
     clearInterval(followTimerId);
     followTimerId = null;
     state.followReady = true;
-    el.waitStatus.classList.remove("is-counting");
-    el.waitStatus.classList.add("is-ready");
-    el.waitText.textContent = "Verified — click I followed to unlock your PDF.";
     el.followedBtn.classList.remove("is-locked");
     el.followedBtn.setAttribute("aria-disabled", "false");
     el.followedLabel.textContent = "I followed";
@@ -444,12 +414,7 @@ el.followedBtn.addEventListener("click", () => {
   }
 
   if (!state.followReady) {
-    const elapsedMs = Date.now() - state.followStartedAt;
-    const remainingSec = Math.max(
-      1,
-      Math.ceil((CONFIG.followWaitSeconds * 1000 - elapsedMs) / 1000)
-    );
-    el.step2Feedback.textContent = `You were too quick! First follow the page — wait ${remainingSec}s.`;
+    el.step2Feedback.textContent = "You were too quick! First follow the page on X.";
     triggerShake(el.followedBtn);
     return;
   }

@@ -491,17 +491,6 @@ input {
   flex-shrink: 0;
 }
 
-.cd-chip {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  background: var(--soft);
-  padding: 3px 8px;
-  border-radius: 999px;
-}
-
 .cd-clock-row {
   display: flex;
   align-items: flex-start;
@@ -886,63 +875,6 @@ input {
 
 .btn-confirm.is-locked:hover { background: #e5dccd; }
 .btn-confirm:not(.is-locked):hover { background: var(--charcoal-hover); }
-
-/* Step 2 Wait Status */
-.wait-status {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--espresso);
-  background: var(--soft);
-  padding: 9px 12px;
-  border-radius: 10px;
-}
-
-.wait-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #b5a89d;
-  flex-shrink: 0;
-}
-
-.wait-status.is-counting .wait-dot {
-  background: var(--orange);
-  animation: pulseDot 0.9s infinite ease-in-out;
-}
-
-.wait-status.is-ready {
-  background: #f5ebe0;
-  color: var(--charcoal);
-  border: 1px solid #e7cbb2;
-}
-
-.wait-status.is-ready .wait-dot { background: var(--orange); }
-
-@keyframes pulseDot {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.35); opacity: 0.65; }
-}
-
-.wait-bar {
-  width: 100%;
-  height: 4px;
-  background: #ebe3d7;
-  border-radius: 999px;
-  overflow: hidden;
-  margin-top: -6px;
-}
-
-.wait-bar-fill {
-  display: block;
-  width: 0%;
-  height: 100%;
-  background: linear-gradient(90deg, var(--orange), var(--pink));
-  transition: width 0.1s linear;
-}
 
 /* Feedback & Micro Animations */
 .is-shaking { animation: shakeX 0.36s ease; }
