@@ -3,276 +3,223 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>20 Essential AI Concepts | Rahul Jha</title>
-  <meta name="description" content="Download the 23-page illustrated guide covering the 20 core building blocks of modern AI systems." />
+  <title>Rahul's Resource Hub | Free Developer Guides</title>
+  <meta name="description" content="Free visual guides and technical PDF references by Rahul Jha (@rahul_3rj) — covering AI engineering, systems programming, and modern web development." />
   <link rel="icon" type="image/jpeg" href="./assets/avatar.jpg" />
   <link rel="apple-touch-icon" href="./assets/avatar.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./hub.css" />
 </head>
 <body>
   <header class="top-nav">
     <div class="top-nav-inner">
-      <a class="nav-profile" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">
-        <img class="nav-avatar" data-avatar src="./assets/avatar.jpg" alt="Rahul Jha" />
+      <a class="nav-profile" href="./">
+        <img class="nav-avatar" src="./assets/avatar.jpg" alt="Rahul Jha" />
         <span class="nav-identity">
-          <span class="nav-name" data-display-name>Rahul Jha</span>
-          <span class="nav-sub" data-brand-subtitle>AI DEVELOPER</span>
+          <span class="nav-name">Rahul Jha</span>
+          <span class="nav-sub">RESOURCE HUB</span>
         </span>
       </a>
 
-      <a class="nav-x-btn" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer" aria-label="Open @rahul_3rj on X">
-        <span class="nav-x-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-          </svg>
-        </span>
-        <span class="nav-x-handle" data-handle>@rahul_3rj</span>
-        <span class="nav-x-arrow" aria-hidden="true">↗</span>
-      </a>
+      <div class="nav-right">
+        <a class="nav-gh-link" href="https://github.com/rahul3rj" target="_blank" rel="noopener noreferrer" aria-label="Open rahul3rj on GitHub">
+          <span>GitHub</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a class="nav-x-btn" href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer" aria-label="Open @rahul_3rj on X">
+          <span class="nav-x-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </span>
+          <span class="nav-x-handle">@rahul_3rj</span>
+          <span class="nav-x-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
   </header>
 
-  <main class="shell">
-    <!-- Left Column: Heading, Freestanding 3D Book Cover & Editorial Chapter List -->
-    <section class="showcase" aria-label="Guide overview">
-      <div class="hero-intro">
+  <main class="hub-main">
+    <!-- Hero + Creator Profile Card -->
+    <section class="hero-grid" aria-label="Rahul's Resource Hub introduction">
+      <div class="hero-copy">
         <div class="eyebrow">
           <span class="eyebrow-mark" aria-hidden="true">
             <i class="em-p"></i><i class="em-o"></i><i class="em-p"></i>
           </span>
-          <span>FREE PDF &nbsp;·&nbsp; 20 CONCEPTS &nbsp;·&nbsp; 23 PAGES</span>
+          <span>RAHUL'S RESOURCE HUB &nbsp;·&nbsp; FREE DEVELOPER GUIDES</span>
         </div>
-        <h1 class="hero-headline">Master the core building blocks of modern AI.</h1>
-        <p class="hero-lead">
-          Clear visual diagrams, practical trade-offs, and 60+ curated links in one concise, printable field guide.
-        </p>
-      </div>
 
-      <div class="book-wrap">
-        <div class="book-3d">
-          <div class="book-pages-edge" aria-hidden="true"></div>
-          <div class="book-cover">
-            <div class="book-spine-sheen" aria-hidden="true"></div>
-            <div class="book-titles">
-              <div class="book-line-1">20 Essential</div>
-              <div class="book-line-2">AI Concepts</div>
-              <div class="book-sub">A Practical<br />Field Guide</div>
-            </div>
-            <div class="book-dark-block" aria-hidden="true"></div>
-            <img class="book-tiger" src="./assets/tiger.png" alt="Tiger illustration on the cover of 20 Essential AI Concepts" />
+        <h1 class="hero-title">Free visual guides &amp; <span>technical references</span>.</h1>
+
+        <p class="hero-lead">
+          Concise, diagram-first PDF guides built for developers who prefer clear mental models over walls of text. Every guide unlocks free in two quick steps.
+        </p>
+
+        <div class="hub-stats" aria-label="Hub highlights">
+          <div class="hub-stat">
+            <strong id="statGuides">2</strong>
+            <span>Guides Live</span>
+          </div>
+          <div class="hub-stat">
+            <strong id="statPages">50</strong>
+            <span>Total Pages</span>
+          </div>
+          <div class="hub-stat">
+            <strong>100%</strong>
+            <span>Free PDFs</span>
           </div>
         </div>
       </div>
 
-      <div class="book-meta">
-        <div class="meta-pills" aria-label="Guide highlights">
-          <span>20 Concepts</span>
-          <i aria-hidden="true">·</i>
-          <span>23 Pages</span>
-          <i aria-hidden="true">·</i>
-          <span>60+ Free Links</span>
+      <aside class="creator-card" aria-label="About Rahul Jha">
+        <div class="cc-head">
+          <img class="cc-avatar" src="./assets/avatar.jpg" alt="Rahul Jha" />
+          <div class="cc-id">
+            <div class="cc-name-row">
+              <strong class="cc-name">Rahul Jha</strong>
+              <span class="cc-loc">India</span>
+            </div>
+            <a class="cc-handle" href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">@rahul_3rj</a>
+          </div>
         </div>
 
-        <ul class="chapter-list" aria-label="Chapters inside the guide">
-          <li><span class="ch-dot ch-orange"></span><span class="ch-name">Foundations &amp; Retrieval</span><span class="ch-num">01–05</span></li>
-          <li><span class="ch-dot ch-apricot"></span><span class="ch-name">Training, Adaptation &amp; Evaluation</span><span class="ch-num">06–09</span></li>
-          <li><span class="ch-dot ch-pink"></span><span class="ch-name">Agents &amp; Tooling</span><span class="ch-num">10–12</span></li>
-          <li><span class="ch-dot ch-orange"></span><span class="ch-name">Inference &amp; Efficiency</span><span class="ch-num">13–16</span></li>
-          <li><span class="ch-dot ch-pink"></span><span class="ch-name">Reliability, Reasoning &amp; Safety</span><span class="ch-num">17–20</span></li>
-        </ul>
-      </div>
+        <p class="cc-bio">
+          Full-Stack Developer | MERN &amp; UI/UX Specialist | Building Scalable Web Experiences — React, Node, MongoDB, PostgreSQL &amp; visual developer guides.
+        </p>
+
+        <div class="cc-stack" aria-label="Core stack">
+          <span>React</span>
+          <span>Node.js</span>
+          <span>MongoDB</span>
+          <span>PostgreSQL</span>
+          <span>UI/UX</span>
+        </div>
+
+        <div class="cc-actions">
+          <a class="btn-x" href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">
+            <span>Follow @rahul_3rj on X</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn-gh" href="https://github.com/rahul3rj" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </aside>
     </section>
 
-    <!-- Right Column: Personal 24h Window + Unlock Card -->
-    <section class="gate-col" aria-label="Unlock and download">
-      <div class="countdown-card" role="timer" aria-live="off">
-        <div class="cd-top">
-          <span class="cd-live">
-            <span class="cd-dot" aria-hidden="true"></span>
-            <span>24-HOUR ACCESS WINDOW</span>
-          </span>
-        </div>
-
-        <div class="cd-clock-row">
-          <div class="cd-unit">
-            <div class="cd-tile" id="cdHours">23</div>
-            <span class="cd-cap">HOURS</span>
-          </div>
-          <span class="cd-sep" aria-hidden="true">:</span>
-          <div class="cd-unit">
-            <div class="cd-tile" id="cdMinutes">59</div>
-            <span class="cd-cap">MIN</span>
-          </div>
-          <span class="cd-sep" aria-hidden="true">:</span>
-          <div class="cd-unit">
-            <div class="cd-tile" id="cdSeconds">59</div>
-            <span class="cd-cap">SEC</span>
+    <!-- Published Guides Catalog -->
+    <section class="guides-section" id="guides" aria-labelledby="guidesHeading">
+      <div class="section-head">
+        <div class="section-head-left">
+          <span class="sec-kicker">Published Guides</span>
+          <div class="sec-title-row">
+            <h2 class="sec-title" id="guidesHeading">Browse every drop</h2>
+            <span class="guide-count" id="guideCountLabel">Showing 2 guides</span>
           </div>
         </div>
 
-        <p class="cd-note" id="cdStartedNote">Limited-time free access · No sign-up required.</p>
+        <div class="filter-row" id="filterRow" role="group" aria-label="Filter guides by category">
+          <button type="button" class="filter-pill is-active" data-category="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-category="AI &amp; ML" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" class="filter-pill" data-category="Systems &amp; Languages" aria-pressed="false">Systems &amp; Languages</button>
+        </div>
       </div>
 
-      <div class="gate-card">
-        <!-- Step Progress -->
-        <div class="progress-track" aria-hidden="true">
-          <div class="progress-seg"><span id="progSeg1"></span></div>
-          <div class="progress-seg"><span id="progSeg2"></span></div>
-        </div>
-
-        <div class="gate-meta-row">
-          <span class="free-kicker" id="kickerLabel">FREE ACCESS</span>
-          <span class="step-counter" id="stepCounter">0 / 2</span>
-        </div>
-
-        <!-- STEP 1: X Post Link -->
-        <div class="step-panel is-active" id="step1" role="region" aria-labelledby="step1Title">
-          <h2 class="step-title" id="step1Title">Unlock the field guide</h2>
-          <p class="step-desc">
-            Paste the link to the <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a> post on X that brought you here.
-          </p>
-
-          <a class="helper-pill" data-post-link href="https://x.com/rahul_3rj/status/2138223316607635961?P7=4v66mhZnxG7O-zQkmhs&s=20" target="_blank" rel="noopener noreferrer">
-            Need the link? Open the <span data-handle>@rahul_3rj</span> post on X <span aria-hidden="true">↗</span>
-          </a>
-
-          <form id="linkForm" novalidate>
-            <div class="input-shell" id="inputShell">
-              <span class="input-prefix" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                </svg>
-              </span>
-              <input
-                type="url"
-                id="postUrlInput"
-                name="postUrl"
-                placeholder="https://x.com/rahul_3rj/status/..."
-                autocomplete="off"
-                spellcheck="false"
-                aria-label="X post URL"
-              />
-              <button type="button" class="paste-btn" id="pasteBtn">Paste</button>
+      <div class="guides-grid" id="guidesGrid">
+        <!-- Fallback static markup for instant paint; hydrated by hub.js -->
+        <article class="guide-card is-warm">
+          <a class="guide-stage" href="./20-ai-concepts/" tabindex="-1" aria-hidden="true">
+            <span class="stage-route">/20-ai-concepts</span>
+            <div class="mini-book mini-book-warm" aria-hidden="true">
+              <div class="mini-book-edge"></div>
+              <div class="mini-ai-cover">
+                <div class="mini-ai-t1">20 Essential</div>
+                <div class="mini-ai-t2">AI Concepts</div>
+                <div class="mini-ai-sub">A Practical Field Guide</div>
+                <div class="mini-ai-dark"></div>
+                <img class="mini-ai-img" src="./assets/tiger.png" alt="Tiger illustration on 20 Essential AI Concepts" />
+              </div>
             </div>
-
-            <div class="feedback-msg" id="step1Feedback" role="alert" aria-live="polite"></div>
-
-            <button type="submit" class="btn-primary btn-dark" id="continueBtn">
-              <span>Continue</span>
-              <span aria-hidden="true">→</span>
-            </button>
-          </form>
-
-          <div class="gate-foot">
-            <span>Step 1 of 2</span>
-            <span>Progress saved</span>
-          </div>
-        </div>
-
-        <!-- STEP 2: Follow Page + 3-Second Check -->
-        <div class="step-panel" id="step2" role="region" aria-labelledby="step2Title">
-          <h2 class="step-title" id="step2Title">Follow to unlock</h2>
-          <p class="step-desc">
-            Follow <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a> on X, then confirm below to access your copy.
-          </p>
-
-          <div class="creator-card">
-            <img class="creator-avatar" data-avatar src="./assets/avatar.jpg" alt="Rahul Jha" />
-            <div class="creator-info">
-              <strong data-display-name>Rahul Jha</strong>
-              <span><span data-brand-subtitle>AI DEVELOPER</span> &nbsp;·&nbsp; <span data-handle>@rahul_3rj</span></span>
-            </div>
-            <span class="creator-x" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-            </span>
-          </div>
-
-          <a class="btn-primary btn-orange follow-btn" id="followBtn" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">
-            <span>Follow <span data-handle>@rahul_3rj</span> on X</span>
-            <span aria-hidden="true">↗</span>
           </a>
-
-          <button type="button" class="btn-primary btn-confirm is-locked" id="followedBtn" aria-disabled="true">
-            <span id="followedLabel">I followed</span>
-            <span id="followedIcon" aria-hidden="true">→</span>
-          </button>
-
-          <div class="feedback-msg is-warn" id="step2Feedback" role="alert" aria-live="polite"></div>
-
-          <div class="gate-foot">
-            <button type="button" class="text-link" id="backToStep1Btn">← Change post link</button>
-            <span>Step 2 of 2</span>
-          </div>
-        </div>
-
-        <!-- STEP 3: Download Unlocked -->
-        <div class="step-panel" id="step3" role="region" aria-labelledby="step3Title">
-          <div class="unlock-banner">
-            <svg class="banner-dither" viewBox="0 0 360 88" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="286" y="10" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.22"/>
-              <rect x="304" y="10" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.34"/>
-              <rect x="322" y="10" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.5"/>
-              <rect x="340" y="10" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.62"/>
-              <rect x="295" y="22" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.2"/>
-              <rect x="313" y="22" width="3.5" height="3.5" fill="#FF52A8" opacity="0.35"/>
-              <rect x="331" y="22" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.48"/>
-              <rect x="349" y="22" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.55"/>
-              <rect x="304" y="34" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.18"/>
-              <rect x="322" y="34" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.36"/>
-              <rect x="340" y="34" width="3.5" height="3.5" fill="#FF6326" opacity="0.5"/>
-              <rect x="331" y="48" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.26"/>
-              <rect x="349" y="48" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.44"/>
-              <rect x="340" y="64" width="3.5" height="3.5" fill="#FFB5AE" opacity="0.28"/>
-            </svg>
-            <div class="unlock-copy">
-              <div class="unlock-badge">UNLOCKED</div>
-              <h2 class="unlock-title" id="step3Title">Your PDF is ready</h2>
+          <div class="guide-body">
+            <div class="guide-meta-top">
+              <span class="guide-cat">AI &amp; ML</span>
+              <span class="guide-specs">23 pages &nbsp;·&nbsp; 3.6 MB</span>
+            </div>
+            <h3 class="guide-title"><a href="./20-ai-concepts/">20 Essential AI Concepts</a></h3>
+            <p class="guide-summary">Clear visual diagrams, practical trade-offs, and 60+ curated links in one concise, printable field guide.</p>
+            <div class="guide-topics">
+              <span class="topic-chip">Foundations &amp; RAG</span>
+              <span class="topic-chip">Fine-Tuning</span>
+              <span class="topic-chip">Agents</span>
+              <span class="topic-chip">Inference &amp; Safety</span>
+            </div>
+            <div class="guide-actions">
+              <a class="guide-cta" href="./20-ai-concepts/"><span>Get Free PDF</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+              <span class="guide-path">/20-ai-concepts</span>
             </div>
           </div>
+        </article>
 
-          <p class="step-desc">
-            Thanks for following <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a>. Download your copy of <strong>20 Essential AI Concepts</strong> below.
-          </p>
-
-          <div class="file-card">
-            <span class="file-tag">PDF</span>
-            <div class="file-info">
-              <strong>20-AI-Concepts-Field-Guide.pdf</strong>
-              <span>23 pages · 3.6 MB · Illustrated guide</span>
+        <article class="guide-card is-crimson">
+          <a class="guide-stage" href="./blood-lang/" tabindex="-1" aria-hidden="true">
+            <span class="stage-route">/blood-lang</span>
+            <div class="mini-book mini-book-crimson" aria-hidden="true">
+              <div class="mini-book-edge mini-edge-dark"></div>
+              <div class="mini-poster-cover">
+                <img class="mini-poster-img" src="./assets/blood-cover.png" alt="Cover artwork for Blood — The Language Reference" />
+              </div>
+            </div>
+          </a>
+          <div class="guide-body">
+            <div class="guide-meta-top">
+              <span class="guide-cat">Systems &amp; Languages</span>
+              <span class="guide-specs">27 pages &nbsp;·&nbsp; 4.6 MB</span>
+            </div>
+            <h3 class="guide-title"><a href="./blood-lang/">Blood — The Language Reference</a></h3>
+            <p class="guide-summary">25-chapter visual reference for the Blood language: 16 ownership rules, structured concurrency, HTTP/SQL, FFI, and compiler internals.</p>
+            <div class="guide-topics">
+              <span class="topic-chip">Zero-GC Ownership</span>
+              <span class="topic-chip">Typed Effects</span>
+              <span class="topic-chip">Native GPU UI</span>
+              <span class="topic-chip">Wasm &amp; Verify</span>
+            </div>
+            <div class="guide-actions">
+              <a class="guide-cta" href="./blood-lang/"><span>Get Free PDF</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+              <span class="guide-path">/blood-lang</span>
             </div>
           </div>
+        </article>
+      </div>
 
-          <a class="btn-primary btn-orange" id="downloadBtn" href="./assets/20-AI-Concepts-Field-Guide.pdf" download="20-AI-Concepts-Field-Guide.pdf">
-            <span>Download PDF</span>
-            <span aria-hidden="true">↓</span>
-          </a>
-
-          <a class="btn-secondary" id="previewBtn" href="./assets/20-AI-Concepts-Field-Guide.pdf" target="_blank" rel="noopener noreferrer">
-            <span>Open PDF in new tab</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <div class="gate-foot">
-            <button type="button" class="text-link" id="resetBtn">Start over</button>
-            <span>Free personal copy</span>
+      <div class="upcoming-strip">
+        <div class="upcoming-left">
+          <span class="upcoming-dot" aria-hidden="true"></span>
+          <div>
+            <strong>More visual guides on the way</strong>
+            <span>Follow @rahul_3rj on X to catch every new drop as soon as it goes live.</span>
           </div>
         </div>
+        <a class="upcoming-link" href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">Follow on X ↗</a>
       </div>
     </section>
   </main>
 
   <footer class="site-foot">
     <div class="site-foot-inner">
-      <span><strong data-display-name>Rahul Jha</strong> &nbsp;·&nbsp; AI Developer</span>
-      <a data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">Follow <span data-handle>@rahul_3rj</span> on X ↗</a>
+      <span><strong>Rahul Jha</strong> &nbsp;·&nbsp; Resource Hub</span>
+      <span class="foot-links">
+        <a href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">X (@rahul_3rj) ↗</a>
+        <a href="https://github.com/rahul3rj" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </span>
     </div>
   </footer>
 
-  <script src="./script.js"></script>
+  <script src="./hub.js"></script>
 </body>
 </html>

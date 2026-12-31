@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blood — The Language Reference | Rahul Jha</title>
+  <meta name="description" content="Download the 27-page visual reference for the Blood programming language: 16 ownership rules, typed effects, structured concurrency, HTTP/SQL, FFI, Wasm, and compiler internals." />
+  <link rel="icon" type="image/jpeg" href="../assets/avatar.jpg" />
+  <link rel="apple-touch-icon" href="../assets/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <a class="nav-brand" href="../" aria-label="Back to Rahul's Resource Hub">
+        <svg class="nav-drop" viewBox="0 0 26 34" fill="#DC1F3A" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M13 1a2 2 0 0 1 3 0l8 14A12 12 0 1 1 2 15Z"/>
+        </svg>
+        <span class="nav-brand-text">
+          <span class="nav-brand-title">BLOOD REFERENCE</span>
+          <span class="nav-brand-sub"><span data-display-name>Rahul Jha</span> &nbsp;·&nbsp; v0.0.28 DOCS</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <a class="nav-hub-link" href="../">← All Guides</a>
+        <a class="nav-x-btn" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer" aria-label="Open @rahul_3rj on X">
+          <span class="nav-x-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </span>
+          <span class="nav-x-handle" data-handle>@rahul_3rj</span>
+          <span class="nav-x-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- Left Column: Manifesto, 3D Blood Cover, Benchmark Strip & Chapter Index -->
+    <section class="showcase" aria-label="Guide overview">
+      <div class="hero-intro">
+        <div class="eyebrow">
+          <span class="eyebrow-sq" aria-hidden="true"></span>
+          <span>FREE PDF &nbsp;·&nbsp; 25 CHAPTERS &nbsp;·&nbsp; 27 PAGES</span>
+        </div>
+        <h1 class="hero-headline">Blood <span class="acc">Language</span> Reference</h1>
+        <div class="hero-manifesto">
+          a <span class="stamp">STUPIDLY FAST</span> language for building anything.<br />
+          <span class="stamp">MEMORY-SAFE</span> with <span class="stamp">TYPED EFFECTS</span> &amp; <span class="stamp">NO GC</span>.<br />
+          includes a <span class="stamp">NATIVE UI</span> library &amp; built-in verification.
+        </div>
+      </div>
+
+      <div class="dossier-stage">
+        <div class="dossier-3d">
+          <div class="dossier-edge" aria-hidden="true"></div>
+          <div class="dossier-frame">
+            <img class="dossier-img" src="../assets/blood-cover.png" alt="Cover artwork for Blood — The Language Reference" />
+          </div>
+        </div>
+
+        <div class="dossier-details">
+          <div class="stat-strip" aria-label="Highlighted benchmarks">
+            <div class="stat-box">
+              <div class="stat-val"><span>~0.2s</span></div>
+              <div class="stat-lbl">1-line check · 3.6M LOC</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">2.37<span>×</span></div>
+              <div class="stat-lbl">faster regex · 50 MB log</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">25–27<span>%</span></div>
+              <div class="stat-lbl">smaller gzip Wasm</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">27</div>
+              <div class="stat-lbl">visual A4 pages</div>
+            </div>
+          </div>
+
+          <div class="ch-block">
+            <div class="sec-h">Contents &nbsp;·&nbsp; 25 Chapters</div>
+            <ul class="ch-table" aria-label="Chapters inside the reference">
+              <li><span class="ch-sq"></span><span class="ch-name">Language &amp; Closures</span><span class="ch-range">01–02</span><span class="ch-pg">p. 03–04</span></li>
+              <li><span class="ch-sq"></span><span class="ch-name">Ownership &amp; 16 Rules</span><span class="ch-range">03–05</span><span class="ch-pg">p. 05–07</span></li>
+              <li><span class="ch-sq amber"></span><span class="ch-name">Effects &amp; Typed Failures</span><span class="ch-range">06–07</span><span class="ch-pg">p. 08–09</span></li>
+              <li><span class="ch-sq"></span><span class="ch-name">Concurrency, HTTP &amp; SQL</span><span class="ch-range">08–11</span><span class="ch-pg">p. 10–13</span></li>
+              <li><span class="ch-sq sage"></span><span class="ch-name">UI, FFI, Wasm &amp; Internals</span><span class="ch-range">12–25</span><span class="ch-pg">p. 14–27</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Tactical 24h Window + Terminal Gate Card -->
+    <section class="gate-col" aria-label="Unlock and download">
+      <div class="countdown-card" role="timer" aria-live="off">
+        <div class="cd-top">
+          <span class="cd-live">
+            <span class="cd-dot" aria-hidden="true"></span>
+            <span>24-HOUR ACCESS WINDOW</span>
+          </span>
+        </div>
+
+        <div class="cd-clock-row">
+          <div class="cd-unit">
+            <div class="cd-tile" id="cdHours">23</div>
+            <span class="cd-cap">HOURS</span>
+          </div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit">
+            <div class="cd-tile" id="cdMinutes">59</div>
+            <span class="cd-cap">MIN</span>
+          </div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit">
+            <div class="cd-tile" id="cdSeconds">59</div>
+            <span class="cd-cap">SEC</span>
+          </div>
+        </div>
+
+        <p class="cd-note" id="cdStartedNote">Limited-time free access · No sign-up required.</p>
+      </div>
+
+      <div class="gate-card">
+        <div class="gate-chrome">
+          <span class="chrome-dots"><i aria-hidden="true"></i><span>BLOOD_DOCS // ACCESS</span></span>
+          <span class="step-counter" id="stepCounter">0 / 2</span>
+        </div>
+
+        <div class="gate-inner">
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-seg"><span id="progSeg1"></span></div>
+            <div class="progress-seg"><span id="progSeg2"></span></div>
+          </div>
+
+          <div class="gate-meta-row">
+            <span class="free-kicker" id="kickerLabel">FREE ACCESS</span>
+          </div>
+
+          <!-- STEP 1: X Post Link -->
+          <div class="step-panel is-active" id="step1" role="region" aria-labelledby="step1Title">
+            <h2 class="step-title" id="step1Title">Unlock the reference</h2>
+            <p class="step-desc">
+              Paste the link to the <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a> post on X that brought you here.
+            </p>
+
+            <a class="helper-pill" data-post-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">
+              Need the link? Open <span data-handle>@rahul_3rj</span> on X <span aria-hidden="true">↗</span>
+            </a>
+
+            <form id="linkForm" novalidate>
+              <div class="input-shell" id="inputShell">
+                <span class="input-prefix" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </span>
+                <input
+                  type="url"
+                  id="postUrlInput"
+                  name="postUrl"
+                  placeholder="https://x.com/rahul_3rj/status/..."
+                  autocomplete="off"
+                  spellcheck="false"
+                  aria-label="X post URL"
+                />
+                <button type="button" class="paste-btn" id="pasteBtn">Paste</button>
+              </div>
+
+              <div class="feedback-msg" id="step1Feedback" role="alert" aria-live="polite"></div>
+
+              <button type="submit" class="btn-primary btn-crimson" id="continueBtn">
+                <span>Continue</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+
+            <div class="gate-foot">
+              <span>Step 1 of 2</span>
+              <span>Progress saved</span>
+            </div>
+          </div>
+
+          <!-- STEP 2: Follow Page -->
+          <div class="step-panel" id="step2" role="region" aria-labelledby="step2Title">
+            <h2 class="step-title" id="step2Title">Follow to unlock</h2>
+            <p class="step-desc">
+              Follow <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a> on X, then confirm below to access your copy.
+            </p>
+
+            <div class="creator-card">
+              <img class="creator-avatar" data-avatar src="../assets/avatar.jpg" alt="Rahul Jha" />
+              <div class="creator-info">
+                <strong data-display-name>Rahul Jha</strong>
+                <span><span data-brand-subtitle>FULL-STACK &amp; AI DEVELOPER</span> &nbsp;·&nbsp; <span data-handle>@rahul_3rj</span></span>
+              </div>
+              <span class="creator-x" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </span>
+            </div>
+
+            <a class="btn-primary btn-crimson follow-btn" id="followBtn" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">
+              <span>Follow <span data-handle>@rahul_3rj</span> on X</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <button type="button" class="btn-primary btn-confirm is-locked" id="followedBtn" aria-disabled="true">
+              <span id="followedLabel">I followed</span>
+              <span id="followedIcon" aria-hidden="true">→</span>
+            </button>
+
+            <div class="feedback-msg is-warn" id="step2Feedback" role="alert" aria-live="polite"></div>
+
+            <div class="gate-foot">
+              <button type="button" class="text-link" id="backToStep1Btn">← Change post link</button>
+              <span>Step 2 of 2</span>
+            </div>
+          </div>
+
+          <!-- STEP 3: Download Unlocked -->
+          <div class="step-panel" id="step3" role="region" aria-labelledby="step3Title">
+            <div class="unlock-banner">
+              <div class="unlock-badge">UNLOCKED // PDF READY</div>
+              <h2 class="unlock-title" id="step3Title">Your PDF is ready</h2>
+            </div>
+
+            <p class="step-desc">
+              Thanks for following <a class="inline-handle" data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer"><span data-handle>@rahul_3rj</span></a>. Download your copy of <strong>Blood — The Language Reference</strong> below.
+            </p>
+
+            <div class="file-card">
+              <span class="file-tag">PDF</span>
+              <div class="file-info">
+                <strong>Blood-Language-Visual-Docs.pdf</strong>
+                <span>27 pages · 4.6 MB · Visual reference</span>
+              </div>
+            </div>
+
+            <a class="btn-primary btn-crimson" id="downloadBtn" href="../assets/Blood-Language-Visual-Docs.pdf" download="Blood-Language-Visual-Docs.pdf">
+              <span>Download PDF</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a class="btn-secondary" id="previewBtn" href="../assets/Blood-Language-Visual-Docs.pdf" target="_blank" rel="noopener noreferrer">
+              <span>Open PDF in new tab</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <div class="gate-foot">
+              <button type="button" class="text-link" id="resetBtn">Start over</button>
+              <span>Free reference copy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="site-foot-inner">
+      <span><strong data-display-name>Rahul Jha</strong> &nbsp;·&nbsp; <a href="../">Resource Hub</a></span>
+      <a data-profile-link href="https://x.com/rahul_3rj" target="_blank" rel="noopener noreferrer">Follow <span data-handle>@rahul_3rj</span> on X ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    window.GUIDE_CONFIG = {
+      displayName: "Rahul Jha",
+      brandSubtitle: "FULL-STACK & AI DEVELOPER",
+      handle: "@rahul_3rj",
+      profileUrl: "https://x.com/rahul_3rj",
+      avatarPath: "../assets/avatar.jpg",
+      // Once you publish the Blood Lang X post, paste its exact URL below:
+      expectedPostUrl: "",
+      pdfPath: "../assets/Blood-Language-Visual-Docs.pdf",
+      pdfFilename: "Blood-Language-Visual-Docs.pdf",
+      storageKey: "blood_lang_download_gate_v1",
+      accessKey: "blood_lang_visitor_access_v1",
+      followWaitSeconds: 3,
+      challengeHours: 24,
+      strictHandleMatch: true,
+    };
+  </script>
+  <script src="../shared/gate.js"></script>
+</body>
+</html>
